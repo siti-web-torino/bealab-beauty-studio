@@ -2,7 +2,7 @@ import { esc, renderHome } from '../src/page.js';
 import { searchMetadata } from '../src/search-data.js';
 import { renderTreatmentPage } from '../src/treatment-page.js';
 
-export const publicSiteUrl = 'https://bealab-beauty-studio.vercel.app/';
+export const publicSiteUrl = 'https://bealab-beautystudio.it/';
 
 export function renderPageHtml(template, { siteUrl = publicSiteUrl, indexable = false, treatment } = {}) {
   const meta = searchMetadata(siteUrl, treatment);
