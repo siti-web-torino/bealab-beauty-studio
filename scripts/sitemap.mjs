@@ -11,9 +11,11 @@ if (url.protocol !== 'https:' || url.username || url.password || url.search || u
 }
 if (!url.pathname.endsWith('/')) url.pathname += '/';
 const siteUrl = url.href;
-const indexable = process.env.VERCEL_ENV
-  ? process.env.VERCEL_ENV === 'production'
-  : Boolean(configuredSite);
+const indexable = process.env.CF_PAGES
+  ? process.env.CF_PAGES_BRANCH === 'main'
+  : process.env.VERCEL_ENV
+    ? process.env.VERCEL_ENV === 'production'
+    : Boolean(configuredSite);
 
 const template = await readFile('dist/index.html', 'utf8');
 await Promise.all([undefined, ...treatments].map(async treatment => {
