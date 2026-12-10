@@ -94,7 +94,7 @@ document.querySelector('[data-privacy]').addEventListener('click', () => openCon
       <dt>Contatto privacy</dt><dd>${emailLink}</dd>
     </dl>
     <h3>Navigazione</h3>
-    <p>Il sito non usa moduli, strumenti di analisi o cookie di profilazione. Si serve della memoria di sessione del browser per mostrare l’animazione introduttiva una sola volta per scheda. Il gestore dell’hosting, <a href="https://vercel.com/legal/privacy-policy" ${external}>Vercel</a>, può trattare dati tecnici di connessione.</p>
+    <p>Il sito non usa moduli né cookie di profilazione. Si serve della memoria di sessione del browser per mostrare l’animazione introduttiva una sola volta per scheda. Il sito è ospitato da <a href="https://www.cloudflare.com/it-it/privacypolicy/" ${external}>Cloudflare</a>, che può trattare dati tecnici di connessione. Per conoscere il numero di visite usa Cloudflare Web Analytics, che produce solo statistiche anonime e aggregate, senza cookie e senza raccogliere dati personali dei visitatori.</p>
     <h3>Contatti e servizi esterni</h3>
     <p>Puoi contattare il centro per informazioni e appuntamenti tramite email, telefono o i collegamenti a <a href="https://www.whatsapp.com/legal/privacy-policy?lang=it" ${external}>WhatsApp</a> e <a href="https://privacycenter.instagram.com/policy/" ${external}>Instagram</a>.</p>
     <p>La mappa si collega a Google quando premi «Carica Google Maps». Google può trattare dati tecnici di connessione secondo la propria <a href="https://policies.google.com/privacy?hl=it" ${external}>informativa privacy</a>.</p>
